@@ -1,0 +1,161 @@
+{
+  "_readme": "Master data bank. For each new job: pick headline, summary, skills, bullets and projects whose tags match the JD. Use only items with evidence 'work' or 'personal_project'. Do not add anything not present here.",
+  "personal": {
+    "name": "Gowrishangar I R",
+    "phone": "9600329230",
+    "email": "harryshangar63@gmail.com",
+    "location": "Whitefield, Bengaluru",
+    "linkedin": null,
+    "github": null
+  },
+  "headline_options": [
+    "AI Engineer",
+    "Python Automation Engineer",
+    "CAE Automation Engineer",
+    "GenAI & Agentic AI Engineer"
+  ],
+  "summary_variants": {
+    "ai_engineer": "AI Engineer building agent-based automation for CAE workflows, with Python and ANSA tools that cut manual CAD-to-mesh effort on full-vehicle models. Now building LLM, RAG and embedding-based retrieval systems, and independently designing and deploying tools for engineering teams.",
+    "automation_focus": "Engineer developing Python automation and agent tools for ANSA that reduce manual CAE pre-processing effort for a team of 10 engineers, with a design background in PTC Creo and SAP PLM.",
+    "design_cae_focus": "Mechatronics engineer with design drafting experience in PTC Creo and SAP PLM, and CAE pre-processing experience delivering assembly-ready full-vehicle models."
+  },
+  "skills": {
+    "llm_genai": {
+      "items": ["LLM APIs", "Structured outputs (Pydantic)", "RAG", "Embedding-based retrieval"],
+      "evidence": "personal_project"
+    },
+    "agents_orchestration": {
+      "items": ["LangGraph", "LangChain", "Multi-agent workflows"],
+      "evidence": "personal_project"
+    },
+    "vector_store": {
+      "items": ["ChromaDB"],
+      "evidence": "personal_project"
+    },
+    "backend_tools": {
+      "items": ["Python", "FastAPI", "Pydantic", "Streamlit", "Git/GitHub"],
+      "evidence": "Python at work; FastAPI, Pydantic, Streamlit in personal project"
+    },
+    "engineering_automation": {
+      "items": ["ANSA API", "Python scripting", "Agent tools for CAE workflows"],
+      "evidence": "work"
+    },
+    "design_plm": {
+      "items": ["PTC Creo (design drafting)", "SAP PLM"],
+      "evidence": "work (L&T apprenticeship)"
+    },
+    "domain": {
+      "items": ["CAD to mesh", "CAE pre-processing", "Full-vehicle assembly models"],
+      "evidence": "work"
+    }
+  },
+  "experience": [
+    {
+      "id": "tcs",
+      "title": "Associate Engineer",
+      "company": "TCS",
+      "location": "Bengaluru",
+      "start": "Sept 2025",
+      "end": "Present",
+      "bullets": [
+        {
+          "text": "Independently design, implement, and deploy Python automation and agent tools using the ANSA API, cutting manual effort in model building and vehicle assembly.",
+          "tags": ["python", "automation", "ansa", "agents", "independent", "deploy"]
+        },
+        {
+          "text": "Deploy these tools to a team of 10 CAE engineers, improving turnaround time by approx. 70% and mesh consistency against client guidelines.",
+          "tags": ["deploy", "impact", "metrics", "teamwork", "quality"]
+        },
+        {
+          "text": "Independently own the full lifecycle, from requirement gathering and design to development, testing and team rollout, applying solution thinking to real engineering pain points.",
+          "tags": ["ownership", "lifecycle", "requirements", "testing", "solution-thinking"]
+        },
+        {
+          "text": "Deliver assembly-ready, simulation-ready full-vehicle models, using these tools in daily production work.",
+          "tags": ["cae", "full-vehicle", "production", "mesh"]
+        }
+      ]
+    },
+    {
+      "id": "lnt",
+      "title": "Apprentice Design Engineer",
+      "company": "L&T Electrical & Automation (Schneider Electric)",
+      "location": null,
+      "start": "Aug 2021",
+      "end": "Sep 2022",
+      "bullets": [
+        {
+          "text": "Prepared design drafts and detailed drawings in PTC Creo, following engineering standards and team guidelines.",
+          "tags": ["creo", "design", "drafting", "standards"]
+        },
+        {
+          "text": "Maintained design data and revisions in SAP PLM, keeping product information consistent across teams.",
+          "tags": ["plm", "sap", "data-management", "revisions"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "resume-agent",
+      "name": "AI Resume Tailoring Agent",
+      "status": "In Progress",
+      "tech": ["Python", "LangGraph", "LangChain", "ChromaDB", "Pydantic", "FastAPI", "Streamlit"],
+      "link": null,
+      "bullets": [
+        {
+          "text": "Designing an agentic GenAI app that matches a job description to a candidate's verified profile and generates an ATS-friendly resume, removing repetitive per-application rewriting and keyword matching.",
+          "tags": ["genai", "agents", "ats", "design"]
+        },
+        {
+          "text": "Building an embedding-based retrieval pipeline (ChromaDB) that matches each JD requirement to supporting evidence in the candidate profile, producing a keyword coverage score and a skill-gap report.",
+          "tags": ["rag", "embeddings", "chromadb", "retrieval"]
+        },
+        {
+          "text": "Developing a multi-agent workflow in LangGraph (JD analyzer, resume writer, accuracy verifier) in which the verifier rejects any claim not grounded in the source profile.",
+          "tags": ["langgraph", "multi-agent", "orchestration", "verification"]
+        },
+        {
+          "text": "Integrating LLM APIs with structured outputs (Pydantic), exposing the system through a FastAPI backend and a Streamlit interface.",
+          "tags": ["llm", "pydantic", "fastapi", "streamlit", "integration"]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor in Mechatronics Engineering",
+      "major": "Robotics and Automation",
+      "institute": "Bannari Amman Institute of Technology",
+      "start": "Oct 2022",
+      "end": "May 2025",
+      "score": "CGPA 7.89 / 10"
+    },
+    {
+      "degree": "Diploma in Mechanical Engineering",
+      "major": null,
+      "institute": "Shree Venkateshwara Hi-Tech Polytechnic College",
+      "start": "Jun 2018",
+      "end": "May 2021",
+      "score": "CGPA 8.47 / 10"
+    }
+  ],
+  "certifications": [
+    {
+      "Anthropic" : "Claude Certified Developer - Foundations"
+    }
+  ],
+  "not_yet_claimable": [
+    "Cloud deployment (AWS/Azure)",
+    "Docker",
+    "Production LLM applications at work",
+    "Any metric other than: team of 10 engineers, approx. 70% turnaround improvement"
+  ],
+  "missing_data_to_add": [
+    "LinkedIn URL",
+    "GitHub URL",
+    "Project GitHub link",
+    "Certifications",
+    "Exact official job title at TCS if different"
+  ]
+}

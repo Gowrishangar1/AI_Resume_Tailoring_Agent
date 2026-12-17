@@ -1,0 +1,65 @@
+{
+  "job_title": null,
+  "company": "Ecolab",
+  "location": null,
+  "work_mode": null,
+  "experience": {
+    "min_years": 1.0,
+    "max_years": 2.0,
+    "description": "Degree and 1-2 years experience."
+  },
+  "education": [
+    "Degree"
+  ],
+  "required_skills": [
+    "large language models (LLMs)",
+    "agent orchestration frameworks",
+    "embedding-based retrieval solutions",
+    "hands-on engineering",
+    "solution thinking",
+    "scalable workflows",
+    "cloud-native delivery",
+    "real-world GenAI application integration"
+  ],
+  "preferred_skills": [],
+  "tools_technologies": [
+    "large language models (LLMs)",
+    "agent orchestration frameworks",
+    "embedding-based retrieval solutions"
+  ],
+  "responsibilities": [
+    "Independently design, implement, and deploy intelligent systems powered by large language models (LLMs), agent orchestration frameworks, and embedding-based retrieval solutions.",
+    "focusing on scalable workflows, cloud-native delivery, and real-world GenAI application integration."
+  ],
+  "action_verbs": [
+    "design",
+    "implement",
+    "deploy",
+    "reports"
+  ],
+  "soft_skills": [
+    "Independently",
+    "solution thinking"
+  ],
+  "domain_keywords": [
+    "intelligent systems",
+    "large language models",
+    "LLMs",
+    "agent orchestration frameworks",
+    "embedding-based retrieval solutions",
+    "scalable workflows",
+    "cloud-native delivery",
+    "GenAI application integration",
+    "AI Engineering"
+  ],
+  "ats_keywords": [
+    "large language models (LLMs)",
+    "agent orchestration frameworks",
+    "embedding-based retrieval solutions",
+    "GenAI application integration",
+    "cloud-native delivery",
+    "scalable workflows",
+    "AI Engineering Manager",
+    "intelligent systems"
+  ]
+}
